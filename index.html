@@ -1,0 +1,51 @@
+
+<html>
+
+  <head>
+    <meta />
+    <meta content="width=device-width, initial-scale=1.0" />
+    <title>Internship Jobs</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #ffffff; color: #333333; }
+      .container { max-width: 600px; margin: auto; padding: 20px; }
+      .banner { background: #5b3cc4; color: #fff; padding: 20px; text-align: center; border-radius: 8px; }
+      .banner h2 { margin: 0; font-size: 20px; }
+      .job-card { border: 1px solid #eeeeee; border-radius: 8px; padding: 15px; margin: 15px 0; background: #fafafa; }
+      .job-card h3 { margin: 0 0 5px; color: #5b3cc4; }
+      .job-card p { margin: 4px 0; font-size: 14px; }
+      .apply-btn { display: inline-block; padding: 10px 20px; margin-top: 10px; background: #5b3cc4; color: #fff; text-decoration: none; border-radius: 20px; font-weight: bold; }
+      .footer { text-align: center; font-size: 12px; color: #999; margin-top: 20px; }
+      @media (max-width: 520px) { .container { padding: 10px; } }
+    </style>
+  </head>
+  <div class="container">
+    <div class="banner">
+      <h2>Your Dream Internship Awaits 🚀</h2>
+      <p>Apply now before others grab the opportunity!</p>
+    </div>
+    <div class="job-card">
+      <h3>{% for item in Linked.testJob.json.jobs limit:1 %} {{item.job_title}}{% endfor %}</h3>
+      <p><strong>Company:</strong> SigmaSchool</p>
+      <p><strong>Location:</strong> IOI Boulevard, Puchong</p>
+      <p><strong>Benefits:</strong> Parking / Transport allowance, Career growth, Meal allowance</p>
+      <a href="#" class="apply-btn">Apply Now</a>
+    </div>
+    <div class="job-card">
+      <h3>{% for item in Linked.testJob.json.jobs offset:1 limit:1 %} {{item.job_title}}{% endfor %}</h3>
+      <p><strong>Company:</strong> Flash Gadgets</p>
+      <p><strong>Location:</strong> Mid Valley City</p>
+      <p><strong>Benefits:</strong> Relaxed dress code, Work-life balance, Career development</p>
+      <a href="#" class="apply-btn">Apply Now</a>
+    </div>
+    <div class="job-card">
+      <h3>{% for item in Linked.testJob.json.jobs offset:2 limit:1 %} {{item.job_title}}{% endfor %}</h3>
+      <p><strong>Company:</strong> SigmaSchool</p>
+      <p><strong>Location:</strong> IOI Boulevard, Puchong</p>
+      <p><strong>Benefits:</strong> Parking / Transport allowance, Career growth, Meal allowance</p>
+      <a href="#" class="apply-btn">Apply Now</a>
+    </div>
+    <div class="footer">
+      © 2025 Job Portal · You received this email because you subscribed
+    </div>
+  </div>
+</html>
